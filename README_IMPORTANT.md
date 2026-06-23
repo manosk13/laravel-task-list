@@ -1,6 +1,17 @@
-# 📝 Task Management System (Laravel 11)
 
-A clean, modular, and enterprise-focused Task Management web application built to demonstrate modern MVC design patterns, strict backend validation, and elegant state management within the **Laravel 11** ecosystem.
+> [!WARNING]
+> **Educational Project**
+>
+> This repository was created as part of the course **Master Laravel, PHP & Full-Stack Skills by Building 5 Production-Ready Apps!** by Piotr Jura, available on Udemy.
+>
+> The purpose of this project is to deepen knowledge of **Laravel**, **PHP**, and **full-stack application development** through practical, hands-on experience. It is intended solely for educational and learning purposes.
+>
+> **Course:** https://www.udemy.com/course/laravel-beginner-fundamentals/
+>
+> **All credits for the course content and instruction belong to Piotr Jura.**
+# 📝 Task Management App (Laravel 11)
+
+A clean, modular Task Management web application built to demonstrate modern MVC design patterns, strict backend validation, and elegant state management within the **Laravel 11** ecosystem.
 
 ---
 
